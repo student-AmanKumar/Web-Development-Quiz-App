@@ -4,6 +4,7 @@
 body{
   margin: 0;
   padding: 0;
+  z-index: index fix;
 }
 .log_in {
   height: 75vh;
@@ -54,11 +55,12 @@ body{
   border: none;
   outline: none;
   color: rgb(16, 15, 15);
-  font-weight: 700;
+  font-weight: 500;
   background: #fff87a;
   cursor: pointer;
   position: relative;
   top: 5%;
+
   left: 25%;
   z-index: 0;
   border-radius: 20px;
